@@ -1,9 +1,10 @@
-@import url("./kanagawa_dragon.css");
+/* @import url("./kanagawa_dragon.css"); */
+@import url("./gruvbox.css");
 
 * {
   /* `otf-font-awesome` is required to be installed for icons */
-  font-family: FontAwesome, Iosevka Nerd Font Mono, sans-serif;
-  font-size: 20px;
+  font-family: FontAwesome, IosevkaTerm Nerd Font Mono, sans-serif;
+  font-size: 32px;
   font-feature-settings: "dlig";
   font-feature-settings: "ss05";
 }
@@ -25,12 +26,13 @@ window#waybar {
   color: @text;
 }
 
-#workspaces {
+#workspaces button {
   background-color: @workspace-bg;
+  color: @text;
+  min-width: 50px;
 }
 #workspaces button.active {
   background-color: @workspace-active-bg;
-  color: @background;
 }
 #workspaces button.urgent {
   background-color: @workspace-urgent-bg;

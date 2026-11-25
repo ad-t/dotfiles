@@ -1,51 +1,51 @@
 {
-  "font": "Iosevka Nerd Font Mono",
-  "height": 30,
+  "font": "IosevkaTerm Nerd Font Mono",
+  "height": 60,
   "spacing": 15,
   "modules-left": [
-    "hyprland/workspaces",
+    "hyprland/workspaces"
   ],
   "modules-center": [
     "clock#date",
-    "clock#time",
+    "clock#time"
   ],
   "modules-right": [
     "network#down",
     "network#up",
     "cpu",
     "memory",
-    "disk",
+    "disk"
   ],
   "cpu": {
     "interval": 1,
-    "format": "  {usage}% ",
+    "format": "  {usage}% "
   },
   "memory": {
     "interval": 1,
-    "format": "  {percentage}% ",
+    "format": "  {percentage}% "
   },
   "clock#date": {
     "interval": 60,
-    "format": " {:%d %B %Y} ",
+    "format": " {:%d %B %Y} "
   },
   "clock#time": {
     "interval": 1,
-    "format": " {:%H:%M:%S} ",
+    "format": " {:%H:%M:%S} "
   },
   "disk": {
     "format": "  {percentage_used}% ",
-    "path": "/home",
+    "path": "/home"
   },
   "network#up": {
     "interval": 1,
     "interface": "enp14s0",
     "format": " {bandwidthUpBytes} ⬆ ",
-    "max-length": 50,
+    "max-length": 50
   },
   "network#down": {
     "interval": 1,
     "interface": "enp14s0",
     "format": " {bandwidthDownBytes} ⬇ ",
-    "max-length": 50,
-  },
+    "max-length": 50
+  }
 }

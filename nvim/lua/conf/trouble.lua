@@ -2,7 +2,7 @@ return {
   "folke/trouble.nvim",
   lazy = false,
   keys = {
-    { "<leader>p", "<cmd>Trouble diagnostics toggle<cr>", desc = "Toggle trouble diagnostics window" }
+    { "<leader>p", "<cmd>Trouble diagnostics toggle filter.buf=0<cr>", desc = "Toggle trouble diagnostics window" }
   },
   opts = {
     modes = {

@@ -1,4 +1,4 @@
-return {
+local mason = {
   "mason-org/mason-lspconfig.nvim",
   config = function()
     -- we'd like to disable lsp logging, however
@@ -12,9 +12,7 @@ return {
       ensure_installed = {
         "ansiblels",
         "bashls",
-        -- about to be deprecateed
-        -- "bufls",
-        -- in favour of this:
+        "biome",
         "buf_ls",
         "clangd",
         "cssls",
@@ -29,13 +27,18 @@ return {
         "taplo",
         "terraformls",
         "tflint",
-        "tsgo",
+        "tsc",
         "lemminx",
         "yamlls",
       },
       automatic_installation = true,
     })
-    vim.lsp.enable('tsgo')
+    vim.lsp.enable('biome')
+    vim.lsp.enable('tsc')
     vim.lsp.enable('jdtls')
   end
+}
+
+return {
+  mason,
 }

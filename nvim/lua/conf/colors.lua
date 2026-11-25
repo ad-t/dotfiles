@@ -46,7 +46,27 @@ local kanagawa = {
   }
 }
 
+local gruvbox = {
+  "ellisonleao/gruvbox.nvim",
+  priority = 1000 ,
+  config = true,
+  opts = function ()
+    return {
+      contrast = "hard",
+      transparent_mode = false,
+      overrides = {
+        SignColumn = { link = "LineNr" },
+        DiagnosticError = { link = "GruvboxRedSign" },
+        DiagnosticWarn = { link = "GruvboxYellowSign" },
+        DiagnosticInfo = { link = "GruvboxGreenSign" },
+        DiagnosticHint = { link = "GruvboxBlueSign" },
+      }
+    }
+  end
+}
+
 return {
   gruxbox_material,
   kanagawa,
+  gruvbox,
 }

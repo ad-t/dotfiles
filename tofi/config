@@ -1,0 +1,26 @@
+font = "/home/adam/.local/share/fonts/IosevkaTermNerdFontMono-Light.ttf"
+font-size = 24
+font-features = dlig, ss05
+hint-font=false
+matching-algorithm=fuzzy
+
+width = 40%
+height = 25%
+border-width = 0
+outline-width = 0
+padding-left = 25
+padding-top = 25
+result-spacing = 25
+num-results = 8
+selection-color = #ebdbb2
+selection-background = #458588
+selection-background-padding = 15
+background-color = #1d2021
+text-color = #ebdbb2
+border-color = #ebdbb2
+border-width = 1
+text-cursor = true
+scale = true
+prompt-text = "> "
+placeholder-color = #3c3836
+placeholder-text = "cmd "

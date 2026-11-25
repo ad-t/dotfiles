@@ -1,4 +1,5 @@
 @define-color text #d4be98;
+@define-color darkbase #1d2021;
 @define-color base #32302f;
 @define-color base2 #282828;
 @define-color base3 #45403d;
@@ -9,12 +10,12 @@
 @define-color yellow #d8a657;
 @define-color green #a9b665;
 
-@define-color background @base;
-@define-color clock-bg @base2;
+@define-color background @darkbase;
+@define-color clock-bg @background;
 @define-color cpu-bg @green;
-@define-color workspace-bg @base2;
+@define-color workspace-bg @background;
 @define-color workspace-active-bg @base3;
 @define-color workspace-urgent-bg @red;
 @define-color memory-bg @orange;
 @define-color disk-bg @red;
-@define-color network-bg @base2;
+@define-color network-bg @darkbase;

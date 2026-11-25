@@ -1,0 +1,20 @@
+[display]
+show_time = true
+# greeting = "greeting"
+align_greeting = "center"
+
+[secret]
+# use the regular hidden version of the password field
+mode = "hidden"
+
+[theme]
+border = "#928374"
+text = "#ebdbb2"
+time = "#d79921"
+container = "#282828"
+title = "#928374"
+greet = "#fb4934"
+prompt = "#d79921"
+input = "#ebdbb2"
+action = "#83a598"
+button = "#458588"

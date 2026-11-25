@@ -1,10 +1,10 @@
 macos_quit_when_last_window_closed yes
 macos_show_window_title_in none
 
-modify_font cell_height 5
-modify_font cell_width 90%
-modify_font baseline -2px
-font_size 16
+modify_font cell_height 1
+modify_font cell_width 100%
+modify_font baseline 0px
+font_size 18
 
 cursor_shape block
 cursor_blink_interval 0
@@ -14,14 +14,10 @@ window_padding_width 15
 hide_window_decorations yes
 shell .
 
-include themes/gruvbox-material-dark-soft.conf
-font_family      family='FiraCode Nerd Font Mono' style=Light features='+calt +zero'
-bold_font        family='FiraCode Nerd Font Mono' style=Regular features='+calt +zero'
-italic_font      family='FiraCode Nerd Font Mono' style=Light features='+calt +zero'
-bold_italic_font family='FiraCode Nerd Font Mono' style=Regular features='+calt +zero'
+include themes/gruvbox_dark.conf
 
-
-# BEGIN_KITTY_THEME
-# Kanagawa_dragon
-include current-theme.conf
-# END_KITTY_THEME
+font_family      family="Atkinson Hyperlegible Mono" features="+dlig +ss05"
+# font_family      family="IosevkaTerm Nerd Font Mono" style=Light features="+dlig +ss05"
+# bold_font        family="IosevkaTerm Nerd Font Mono" style=Light features="+dlig +ss05"
+# italic_font      family="IosevkaTerm Nerd Font Mono" style=Italic features="+dlig +ss05"
+# bold_italic_font family="IosevkaTerm Nerd Font Mono" style=Italic features="+dlig +ss05"

@@ -11,25 +11,27 @@
   separator_height = 2
 	separator_color = frame
   padding = 20
-  horizontal_padding = 20
-  frame_width = 5
+  horizontal_padding = 40
+  frame_width = 1
 	frame_color = "#89B4FA"
-  font = Iosevka Nerd Font Mono 20
-  format = "<b>%s</b>\n%b"
+  # font = IosevkaTerm Nerd Font Mono 14
+  font = Atkinson Hyperlegible 24
+  format = "<i>%s</i>\n%b"
   word_wrap = yes
   min_icon_size = 128
 
 [urgency_low]
-	background = "#0d0c0c"
-	foreground = "#c5c9c5"
-	frame_color = "#2d4f67"
+	background = "#1d2021"
+	# background = "#282828"
+	foreground = "#ebdbb2"
+	frame_color = "#689d6a"
 
 [urgency_normal]
-	background = "#0d0c0c"
-	foreground = "#c5c9c5"
-	frame_color = "#c8c093"
+	background = "#282828"
+	foreground = "#ebdbb2"
+	frame_color = "#458588"
 
 [urgency_critical]
-	background = "#0d0c0c"
-	foreground = "#c5c9c5"
-	frame_color = "#c4746e"
+	background = "#282828"
+	foreground = "#ebdbb2"
+	frame_color = "#cc241d"

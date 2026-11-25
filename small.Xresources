@@ -1,6 +1,0 @@
-Xft.dpi: 175
-
-! Rofi config
-rofi.font: Deja Vu Sans Mono 24
-
-#include ".config/dotfiles/shared.Xresources"
