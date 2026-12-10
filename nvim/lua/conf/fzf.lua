@@ -8,6 +8,9 @@ return {
   opts = {
     -- fzf_args = vim.env.FZF_DEFAULT_OPTS,
     -- fzf_bin = "sk",
+    files = {
+      multiprocess = true,
+    },
     winopts = {
       border = false,
       preview = {

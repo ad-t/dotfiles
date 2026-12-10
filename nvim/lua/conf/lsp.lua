@@ -4,7 +4,7 @@ local mason = {
     -- we'd like to disable lsp logging, however
     -- still provide the ability to enable debug
     -- logging if required
-    vim.lsp.set_log_level("off")
+    vim.lsp.log.set_level("off")
     -- vim.lsp.set_log_level("debug")
     -- enforce a specific loading order
     require("mason").setup()
@@ -12,12 +12,11 @@ local mason = {
       ensure_installed = {
         "ansiblels",
         "bashls",
-        "biome",
+        -- "biome",
         "buf_ls",
         "clangd",
         "cssls",
         "dockerls",
-        "eslint",
         "gopls",
         "html",
         "jsonls",
@@ -33,9 +32,20 @@ local mason = {
       },
       automatic_installation = true,
     })
-    vim.lsp.enable('biome')
     vim.lsp.enable('tsc')
     vim.lsp.enable('jdtls')
+
+    vim.lsp.enable('oxfmt')
+    vim.api.nvim_create_autocmd("BufWritePre", {
+      callback = function(args)
+        vim.lsp.buf.format({
+          bufnr = args.buf,
+          filter = function(client)
+            return client.name == "oxfmt"
+          end,
+        })
+      end,
+    })
   end
 }
 

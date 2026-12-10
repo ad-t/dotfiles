@@ -1,0 +1,7 @@
+# asset files
+*.webp
+*.jpg
+*.svg
+*.avif
+*.png
+.react-router

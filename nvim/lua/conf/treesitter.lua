@@ -14,41 +14,32 @@ local treesitter_context = {
 local treesitter = {
   'nvim-treesitter/nvim-treesitter',
   build = ":TSUpdate",
-  branch = 'master',
+  branch = 'main',
   lazy = false,
   config = function()
-    local config = require("nvim-treesitter.configs")
+    local ensureInstalled = {
+      'lua',
+      'typescript',
+      'typescriptreact',
+      'tsx',
+    }
 
-    config.setup({
-      ensure_installed = {
-        "bash",
-        "c",
-        "css",
-        "dockerfile",
-        "fish",
-        "gitignore",
-        "html",
-        "javascript",
-        "json",
-        "lua",
-        "markdown",
-        "nix",
-        "proto",
-        "terraform",
-        "tsx",
-        "typescript",
-        "xml",
-        "yaml",
-      },
-      auto_install = true,
-      sync_install = false,
-      highlight = { enable = true },
-      indent = {
-        enable = true,
-        disable = { "typescript", "tsx", "typescriptreact", "javascript", "jsx", "javascriptreact" },
-      },
-      ignore_install = { 'org' },
+    vim.api.nvim_create_autocmd('FileType', {
+      callback = function()
+        -- Enable treesitter highlighting and disable regex syntax
+        pcall(vim.treesitter.start) 
+        -- Enable treesitter-based indentation
+        vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+      end
     })
+
+    local alreadyInstalled = require('nvim-treesitter.config').get_installed()
+    local parsersToInstall = vim.iter(ensureInstalled)
+    :filter(function(parser)
+      return not vim.tbl_contains(alreadyInstalled, parser)
+    end)
+    :totable()
+    require('nvim-treesitter').install(parsersToInstall)
   end,
 }
 
